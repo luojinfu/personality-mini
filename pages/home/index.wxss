@@ -1,0 +1,70 @@
+.home-page {
+  background:
+    radial-gradient(circle at top left, rgba(214, 160, 86, 0.22), transparent 34%),
+    radial-gradient(circle at top right, rgba(197, 95, 59, 0.12), transparent 26%),
+    linear-gradient(180deg, #f8f2e8 0%, #f6f1ea 100%);
+}
+
+.hero {
+  margin-top: 24rpx;
+}
+
+.section {
+  margin-top: 24rpx;
+}
+
+.section-title {
+  font-size: 30rpx;
+  font-weight: 700;
+}
+
+.section-copy {
+  margin-top: 12rpx;
+  line-height: 1.7;
+  font-size: 28rpx;
+  color: #6b7280;
+}
+
+.actions {
+  display: grid;
+  gap: 20rpx;
+  margin-top: 28rpx;
+}
+
+.highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rpx;
+  margin-top: 28rpx;
+}
+
+.chip {
+  padding: 12rpx 20rpx;
+  border-radius: 999rpx;
+  background: #f3e6d7;
+  color: #744d2d;
+  font-size: 24rpx;
+}
+
+.grid {
+  display: grid;
+  gap: 20rpx;
+  margin-top: 24rpx;
+}
+
+.feature-card,
+.legal-card {
+  background: rgba(255, 253, 248, 0.92);
+}
+
+.feature-title {
+  font-size: 30rpx;
+  font-weight: 700;
+}
+
+.feature-copy {
+  margin-top: 14rpx;
+  font-size: 28rpx;
+  line-height: 1.7;
+  color: #667085;
+}

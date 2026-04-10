@@ -1,0 +1,20 @@
+<view class="page-shell">
+  <view wx:if="{{history.length === 0}}" class="card empty-card">
+    <view class="eyebrow">Persona Lab</view>
+    <view class="title">No saved sessions yet</view>
+    <view class="subtitle">Finish one assessment and your recent results will appear here automatically.</view>
+  </view>
+
+  <view wx:else class="history-list">
+    <block wx:for="{{history}}" wx:key="id">
+      <view class="card history-item" data-id="{{item.id}}" bindtap="viewDetail">
+        <view class="row">
+          <view class="history-code">{{item.profile.code}}</view>
+          <view class="history-time">{{item.createdAt}}</view>
+        </view>
+        <view class="history-title">{{item.profile.title}}</view>
+        <view class="history-summary">{{item.profile.summary}}</view>
+      </view>
+    </block>
+  </view>
+</view>

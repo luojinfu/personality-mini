@@ -1,0 +1,34 @@
+<view class="page-shell home-page">
+  <view class="hero card">
+    <view class="eyebrow">{{meta.brand}}</view>
+    <view class="title">{{meta.heroTitle}}</view>
+    <view class="subtitle">{{meta.heroSubtitle}}</view>
+
+    <view class="highlights">
+      <block wx:for="{{meta.highlights}}" wx:key="*this">
+        <view class="chip">{{item}}</view>
+      </block>
+    </view>
+  </view>
+
+  <view class="grid">
+    <view class="card feature-card">
+      <view class="feature-title">Product shape</view>
+      <view class="feature-copy">Home, quiz, result, history, and a cleaner brand voice that feels demo-ready.</view>
+    </view>
+    <view class="card feature-card">
+      <view class="feature-title">Launch purpose</view>
+      <view class="feature-copy">Ideal for practicing project import, preview, screenshots, review copy, and release flow.</view>
+    </view>
+  </view>
+
+  <view class="card legal-card">
+    <view class="feature-title">Friendly legal note</view>
+    <view class="feature-copy">{{meta.legalNote}}</view>
+  </view>
+
+  <view class="actions">
+    <button class="primary-btn" bindtap="startQuiz">Start assessment</button>
+    <button class="secondary-btn" bindtap="viewHistory">View history</button>
+  </view>
+</view>

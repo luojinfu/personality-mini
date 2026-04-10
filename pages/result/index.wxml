@@ -1,0 +1,49 @@
+<view class="page-shell" wx:if="{{record}}">
+  <view class="card hero-card">
+    <view class="eyebrow">Persona Lab result</view>
+    <view class="result-code">{{record.profile.code}}</view>
+    <view class="title">{{record.profile.title}}</view>
+    <view class="subtitle">{{record.profile.summary}}</view>
+    <view class="vibe">{{record.profile.vibe}}</view>
+  </view>
+
+  <view class="card section">
+    <view class="section-title">Strengths</view>
+    <block wx:for="{{record.profile.strengths}}" wx:key="*this">
+      <view class="pill">{{item}}</view>
+    </block>
+  </view>
+
+  <view class="card section">
+    <view class="section-title">Dimension snapshot</view>
+    <block wx:for="{{dimensionRows}}" wx:key="label">
+      <view class="score-row">
+        <view class="score-head">
+          <text>{{item.label}}</text>
+          <text>{{item.left}}{{item.leftScore}} : {{item.rightScore}}{{item.right}}</text>
+        </view>
+        <view class="meter">
+          <view class="meter-left" style="width: {{(item.leftScore / ((item.leftScore + item.rightScore) || 1)) * 100}}%;"></view>
+        </view>
+      </view>
+    </block>
+  </view>
+
+  <view class="card section">
+    <view class="section-title">Watch-outs</view>
+    <block wx:for="{{record.profile.risks}}" wx:key="*this">
+      <view class="list-item">{{item}}</view>
+    </block>
+  </view>
+
+  <view class="card section">
+    <view class="section-title">Practical advice</view>
+    <view class="advice">{{record.profile.advice}}</view>
+    <view class="legal-note">For self-reflection and entertainment only. Not a diagnosis.</view>
+  </view>
+
+  <view class="actions">
+    <button class="primary-btn" bindtap="restart">Retake assessment</button>
+    <button class="secondary-btn" bindtap="goHistory">Open history</button>
+  </view>
+</view>

@@ -1,0 +1,17 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/quiz/index",
+    "pages/result/index",
+    "pages/history/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "Persona Lab",
+    "navigationBarBackgroundColor": "#f4ecdf",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f7f2e8",
+    "backgroundTextStyle": "light"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

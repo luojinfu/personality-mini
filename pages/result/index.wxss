@@ -1,0 +1,89 @@
+.hero-card {
+  margin-top: 24rpx;
+  background: linear-gradient(180deg, #fff7ec 0%, #fffdf8 100%);
+}
+
+.result-code {
+  display: inline-flex;
+  width: fit-content;
+  padding: 12rpx 22rpx;
+  border-radius: 999rpx;
+  background: #f3dfc7;
+  color: #8d4e2e;
+  font-size: 26rpx;
+  font-weight: 700;
+}
+
+.vibe {
+  margin-top: 20rpx;
+  font-size: 28rpx;
+  line-height: 1.7;
+  color: #735742;
+}
+
+.section {
+  margin-top: 24rpx;
+}
+
+.section-title {
+  margin-bottom: 18rpx;
+  font-size: 30rpx;
+  font-weight: 700;
+}
+
+.pill {
+  display: inline-flex;
+  margin: 0 16rpx 16rpx 0;
+  padding: 12rpx 20rpx;
+  border-radius: 999rpx;
+  background: #f8ecde;
+  color: #6d5233;
+  font-size: 26rpx;
+}
+
+.list-item,
+.advice {
+  font-size: 28rpx;
+  line-height: 1.8;
+  color: #4b5563;
+}
+
+.score-row + .score-row {
+  margin-top: 20rpx;
+}
+
+.score-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24rpx;
+  font-size: 24rpx;
+  color: #6b7280;
+}
+
+.meter {
+  margin-top: 12rpx;
+  height: 16rpx;
+  border-radius: 999rpx;
+  background: #f0e4d6;
+  overflow: hidden;
+}
+
+.meter-left {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #d9894b 0%, #bf6040 100%);
+}
+
+.legal-note {
+  margin-top: 18rpx;
+  font-size: 24rpx;
+  line-height: 1.7;
+  color: #8a8f98;
+}
+
+.actions {
+  display: grid;
+  gap: 20rpx;
+  margin: 28rpx 0 40rpx;
+}

@@ -1,0 +1,68 @@
+page {
+  background: #f7f2e8;
+  color: #1f2937;
+  font-family: "PingFang SC", "Helvetica Neue", sans-serif;
+}
+
+.page-shell {
+  min-height: 100vh;
+  padding: 32rpx;
+  box-sizing: border-box;
+}
+
+.card {
+  background: #fffdfa;
+  border-radius: 32rpx;
+  padding: 32rpx;
+  box-shadow: 0 24rpx 60rpx rgba(100, 66, 28, 0.08);
+}
+
+.title {
+  font-size: 44rpx;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.subtitle {
+  margin-top: 16rpx;
+  font-size: 28rpx;
+  line-height: 1.7;
+  color: #6b7280;
+}
+
+.eyebrow {
+  font-size: 22rpx;
+  letter-spacing: 3rpx;
+  text-transform: uppercase;
+  color: #9b6a3a;
+}
+
+.primary-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 88rpx;
+  border-radius: 999rpx;
+  background: linear-gradient(135deg, #cf7a43 0%, #ba4e3b 100%);
+  color: #fff;
+  font-size: 30rpx;
+  font-weight: 600;
+  border: none;
+}
+
+.secondary-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 88rpx;
+  border-radius: 999rpx;
+  background: #efe4d3;
+  color: #5f4734;
+  font-size: 30rpx;
+  font-weight: 600;
+  border: none;
+}
+
+.muted {
+  color: #7a7f87;
+}

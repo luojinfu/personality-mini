@@ -1,0 +1,25 @@
+<view class="page-shell">
+  <view class="card question-card">
+    <view class="eyebrow">Persona Lab assessment</view>
+    <view class="progress-row">
+      <view class="progress-text">Question {{currentIndex + 1}} / {{questions.length}}</view>
+      <view class="progress-track">
+        <view class="progress-fill" style="width: {{((currentIndex + 1) / questions.length) * 100}}%;"></view>
+      </view>
+    </view>
+
+    <view class="title question-title">{{questions[currentIndex].prompt}}</view>
+
+    <view class="options">
+      <block wx:for="{{questions[currentIndex].options}}" wx:key="text">
+        <button class="option-btn" data-index="{{index}}" bindtap="chooseOption">
+          {{item.text}}
+        </button>
+      </block>
+    </view>
+  </view>
+
+  <button class="secondary-btn back-btn" bindtap="goPrev" disabled="{{currentIndex === 0}}">
+    Previous question
+  </button>
+</view>
